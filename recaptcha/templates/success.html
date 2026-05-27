@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #4CAF50;
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            overflow: hidden;
+        }
+        nav a {
+            float: left;
+            display: block;
+            color: white;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            padding-left:200px;
+        }
+        main {
+            padding: 20px;
+            text-align: center;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px auto;
+            width: 60%;
+            box-shadow: 0px 2px 6px rgba(0,0,0,0.2);
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome, User!</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href='#'>About us</a>
+        <a href="#">Profile</a>
+        <a href="#">Settings</a>
+        <a href="/">Logout</a>
+    </nav>
+
+    <main>
+        <div class="card">
+            <h2>{{"Dashboard"|upper}}</h2>
+            <p>You have successfully signed in using reCAPTCHA.</p>
+            <p>This is your homepage after login.</p>
+        </div>
+    </main>
+
+    <footer>
+        &copy; 2025 My Django Project
+    </footer>
+</body>
+</html>

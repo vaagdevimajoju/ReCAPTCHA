@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign In</title>
+    <link rel="stylesheet" href="{% static 'login.css' %}">
+</head>
+<body>
+    <div class="container">
+        <!-- Add method POST -->
+        <form class="signin-form" method="post">
+            {% csrf_token %}
+            <h2>Sign In</h2>
+            
+            <div class="input-group">
+                <label for="username">Username</label>
+                <input type="text" name="username" id="username" placeholder="Enter your username" required>
+            </div>
+            
+            <div class="input-group">
+                <label for="password">Password</label>
+                <input type="password" name="password" id="password" placeholder="Enter your password" required>
+            </div>
+
+            <!-- reCAPTCHA Widget -->
+            <div class="g-recaptcha" data-sitekey="{{ RECAPTCHA_PUBLIC_KEY }}"></div><br>
+             
+            <button type="submit">Sign In</button>
+            
+            <p class="signup-link" >
+                Don't have an account? <a href="#">Sign Up</a>
+            </p><br>
+            {% if error %}
+<p style="color:red;">{{ error }}</p>
+{% endif %}
+        </form>
+    </div>
+
+    <!-- Load reCAPTCHA Script -->
+
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+
+</body>
+</html>

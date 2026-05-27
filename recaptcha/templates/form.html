@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Form</title>
+</head>
+<body>
+    <h2>Enter Your Details</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+    {{details.as_p }}
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
